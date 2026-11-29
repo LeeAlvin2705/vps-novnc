@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://bind-receive-units-rugby.trycloudflare.com/vnc.html
+URL       : https://sofa-tim-tent-illinois.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-29 04:21:49
+Created   : 2026-11-29 13:53:47
 =======================================================
