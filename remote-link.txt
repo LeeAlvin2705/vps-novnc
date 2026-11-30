@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://superior-smile-arc-biology.trycloudflare.com/vnc.html
+URL       : https://allowing-milton-enjoyed-since.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-30 04:58:53
+Created   : 2026-11-30 16:26:32
 =======================================================
